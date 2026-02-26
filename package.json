@@ -1,0 +1,31 @@
+{
+  "name": "health-ai-dashboard",
+  "version": "1.0.0",
+  "description": "AI-powered Apple Health dashboard — Vue 3 + Vuetify 3 + Claude AI",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"node server.js\" \"vite\"",
+    "dev:ui": "vite",
+    "dev:proxy": "node server.js",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@mdi/font": "^7.4.47",
+    "apexcharts": "^4.0.0",
+    "dayjs": "^1.11.10",
+    "pinia": "^2.1.7",
+    "pinia-plugin-persistedstate": "^3.2.1",
+    "vue": "^3.4.21",
+    "vue-router": "^4.3.0",
+    "vue3-apexcharts": "^1.4.4",
+    "vuetify": "^3.5.11"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "concurrently": "^9.0.0",
+    "sass": "^1.72.0",
+    "vite": "^5.2.0",
+    "vite-plugin-vuetify": "^2.0.3"
+  }
+}
